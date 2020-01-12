@@ -1,0 +1,1 @@
+Hi, I'm AJ Williams, a senior at the College of Charleston. I will be posting my notes and assignments for CSCI 462 here as I did last semester for CSCI 362. I am choosing to use github wiki instead of wix this time to avoid later problems with exporting my blog. I am looking forward to working with my team.
