@@ -19,3 +19,5 @@ Nonlinear machine learning models are more robust to adversarial data. This robu
 
 ## Conclusion
 Because machine learning is still fairly new, there are many improvements to be made. Defending against adversarial inputs presents an area where attackers will advance at the same time as defenders, creating an arms race. The best possible way to stifle attackers might be to protect the data rather than the interpretation of it, but that's none of my business...
+
+This was an overview of "Making Machine Learning Robust Against Adversarial Inputs" from Vol. 61, No. 07 of"Communications of the ACM"
