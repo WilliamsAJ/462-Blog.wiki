@@ -7,3 +7,6 @@ create retrieve update delete
 
 Normalization:
 6 rules
+
+Security:
+
